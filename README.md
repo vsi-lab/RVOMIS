@@ -5,8 +5,7 @@ five-point essential-matrix estimation, and P3P/MSAC pose estimation. Beyond
 minimally invasive surgery, it can also serve as a baseline for monocular VO
 evaluation.
 
-**Project Page:** [RVO-MIS](https://cho-wang001.github.io/rvomis/)<br>
-**Paper:** [RVO-MIS: Robust Visual Odometry for Minimally Invasive Surgery](https://openreview.net/pdf?id=Gr3W3c5tz9)
+[MIDL 2026 paper](https://proceedings.mlr.press/v315/wang26b.html) · [Project page](https://cho-wang001.github.io/rvomis/) · [OpenReview PDF](https://openreview.net/pdf?id=Gr3W3c5tz9)
 
 ## Installation
 
@@ -173,7 +172,7 @@ We would greatly appreciate it if you could cite this project:
   author={Zhuo Wang and Chiang-Heng Chien and Eungjoo Lee},
   booktitle={Medical Imaging with Deep Learning},
   year={2026},
-  url={https://openreview.net/forum?id=Gr3W3c5tz9}
+  url={https://proceedings.mlr.press/v315/wang26b.html}
 }
 ```
 
